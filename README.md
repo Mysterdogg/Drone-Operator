@@ -1,6 +1,6 @@
 # Drone Operator by Mysterdogg
 
-Not every Newsvan roaming the streets of San Andreas is just another news vehicle. Be the sensor operator of a drone, not its pilot. Use the drone to take photographs of the city and its inhabitants without anyone noticing your presence or turn a routine surveillance operation into something considerably more destructive.
+Now not every Newsvan roaming the streets of San Andreas is just another news vehicle. Some are actually disguised government surveillance units, equipped with remotely operated drones designed to monitor the population without attracting attention.
 
 ## Requirements
 
